@@ -1,0 +1,21 @@
+# ROS 2 workspace
+build/
+install/
+log/
+
+# colcon, Python, VSCode 등
+.colcon/*
+*.pyc
+__pycache__/
+.vscode/
+.idea/
+
+# ROS bag, 큰 파일 금지
+*.bag
+*.db3
+rosbag2_*/ 
+
+# 맵/이미지 중 불필요 캐시
+*.pgm~
+*.png~
+*.jpg~
